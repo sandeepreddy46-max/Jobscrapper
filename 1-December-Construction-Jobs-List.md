@@ -1,6 +1,26 @@
 # 🏗️ Construction Entry-Level Jobs — December 01, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-01 23:33:55
+
+📊 **6 new construction jobs this batch:**
+- Clayco, Chicago, Ill.: 1 job
+- Gilbane Building Co., Providence, R.I.†: 1 job
+- JE Dunn Construction Co., Kansas City, Mo.: 2 jobs
+- Sundt Construction Inc., Tempe, Ariz.: 1 job
+- The Weitz Co., Des Moines, Iowa†: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **Clayco, Chicago, Ill.** | Cheyenne, WY, United States | Project Cost Engineer | [Apply](https://jobs.crelate.com/portal/clayco/job/u3drojk5jhqdccidfwt9pnnsfo) | 2026-12-01T17:10:24Z |
+| **Gilbane Building Co., Providence, R.I.†** | N/A | Construction Engineer I | [Apply](https://careers-gilbaneco.icims.com/jobs/14826/construction-engineer-i/job?in_iframe=1) | 2024-12-01T23:32:43.495Z |
+| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Project Engineer - Self Perform, AFG | [Apply](https://jobs.jedunn.com/job/Charlotte-Project-Engineer-Self-Perform%2C-AFG-NC-28217/1454999600/) | Unknown |
+| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Project Engineer 1, Mission Critical | [Apply](https://jobs.jedunn.com/job/El-Paso-Project-Engineer-1%2C-Mission-Critical-TX-79901/1454923100/) | Unknown |
+| **Sundt Construction Inc., Tempe, Ariz.** | Burlington, TX, United States | Field Coordinator | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12006/?utm_medium=jobshare) | 2026-12-01 |
+| **The Weitz Co., Des Moines, Iowa†** | Council Hill, OK, US | Project Safety Engineer | [Apply](https://careers.weitz.com/job/council-hill/project-safety-engineer/48937/104049047664) | 2026-12-01 |
+
+---
+
 ### 🕐 Batch at 2026-12-01 04:32:09
 
 📊 **28 new construction jobs this batch:**
