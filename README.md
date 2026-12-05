@@ -1,6 +1,18 @@
 # 🏗️ Construction Entry-Level Jobs — December 05, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-05 11:37:23
+
+📊 **2 new construction jobs this batch:**
+- Swinerton Inc., Concord, Calif.: 2 jobs
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **Swinerton Inc., Concord, Calif.** | Los Angeles CA | Assistant Superintendent | [Apply](https://swinerton.wd1.myworkdayjobs.com/en-US/Swinerton_External_Career/job/Los-Angeles-CA/Assistant-Superintendent_J18370) | Posted 3 Days Ago |
+| **Swinerton Inc., Concord, Calif.** | Dallas TX | Assistant Superintendent | [Apply](https://swinerton.wd1.myworkdayjobs.com/en-US/Swinerton_External_Career/job/Dallas-TX/Assistant-Superintendent_J18368) | Posted 3 Days Ago |
+
+---
+
 ### 🕐 Batch at 2026-12-05 02:20:20
 
 📊 **6 new construction jobs this batch:**
