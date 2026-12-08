@@ -1,6 +1,19 @@
 # 🏗️ Construction Entry-Level Jobs — December 08, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-08 23:58:38
+
+📊 **2 new construction jobs this batch:**
+- Gilbane Building Co., Providence, R.I.†: 1 job
+- JE Dunn Construction Co., Kansas City, Mo.: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **Gilbane Building Co., Providence, R.I.†** | N/A | Field Engineer II | [Apply](https://careers-gilbaneco.icims.com/jobs/15550/field-engineer-ii/job?in_iframe=1) | 2024-12-08T23:57:44.925Z |
+| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Project Coordinator | [Apply](https://jobs.jedunn.com/job/Minneapolis-Project-Coordinator-MN-55401/1457023800/) | Unknown |
+
+---
+
 ### 🕐 Batch at 2026-12-08 12:56:35
 
 📊 **1 new construction jobs this batch:**
