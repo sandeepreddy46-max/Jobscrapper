@@ -1,6 +1,17 @@
 # 🏗️ Construction Entry-Level Jobs — December 08, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-08 12:56:35
+
+📊 **1 new construction jobs this batch:**
+- The Weitz Co., Des Moines, Iowa†: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **The Weitz Co., Des Moines, Iowa†** | Cedar Rapids, IA, US | Assistant Project Manager - Data Center - (Traveling) | [Apply](https://careers.weitz.com/job/cedar-rapids/assistant-project-manager-data-center-traveling/48937/104333686432) | 2026-12-08 |
+
+---
+
 ### 🕐 Batch at 2026-12-08 01:30:28
 
 📊 **4 new construction jobs this batch:**
