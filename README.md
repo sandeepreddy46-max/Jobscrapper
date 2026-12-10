@@ -1,6 +1,21 @@
 # 🏗️ Construction Entry-Level Jobs — December 10, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-10 16:31:36
+
+📊 **3 new construction jobs this batch:**
+- JE Dunn Construction Co., Kansas City, Mo.: 1 job
+- SpaceX: 1 job
+- The Weitz Co., Des Moines, Iowa†: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Project Engineer 2 | [Apply](https://jobs.jedunn.com/job/Dallas-Project-Engineer-2-TX-75254/1447337900/) | Unknown |
+| **SpaceX** | San Francisco, CA | Field Engineer, Enterprise | [Apply](https://boards.greenhouse.io/spacex/jobs/8965503002?gh_jid=8965503002) | 2026-12-09T21:51:07-05:00 |
+| **The Weitz Co., Des Moines, Iowa†** | Lincoln, NE | Project Engineer II | [Apply](https://weitz.wd504.myworkdayjobs.com/en-US/WeitzCareers/job/Lincoln-NE/Project-Engineer-II_R-100501) | Posted 7 Days Ago |
+
+---
+
 ### 🕐 Batch at 2026-12-10 01:21:54
 
 📊 **9 new construction jobs this batch:**
