@@ -1,6 +1,23 @@
 # 🏗️ Construction Entry-Level Jobs — December 16, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-16 22:58:14
+
+📊 **5 new construction jobs this batch:**
+- Clark Group, McLean, Va.: 3 jobs
+- Samsung Electronics: 1 job
+- Sundt Construction Inc., Tempe, Ariz.: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **Clark Group, McLean, Va.** | Los Angeles, CA | Assistant Superintendent (multifamily) | [Apply](https://clark.wd503.myworkdayjobs.com/en-US/ClarkExternal/job/Los-Angeles-CA/Assistant-Superintendent--multifamily-_R5025999) | Posted Today |
+| **Clark Group, McLean, Va.** | Kansas City, MO | Project Engineer | [Apply](https://clark.wd503.myworkdayjobs.com/en-US/ClarkExternal/job/Kansas-City-MO/Project-Engineer_R5025997) | Posted Yesterday |
+| **Clark Group, McLean, Va.** | Washington, DC | Safety Engineer | [Apply](https://clark.wd503.myworkdayjobs.com/en-US/ClarkExternal/job/Washington-DC/Safety-Engineer_R5026001) | Posted Today |
+| **Samsung Electronics** | Austin, TX | CSA Project Engineer | [Apply](https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/CSA-Project-Engineer_R122911?locations=e2e963279736101307c7218e23e80000&locations=189767dd6c92012d02b6bc83a529e178&locations=9679a39fc7361030509d856e0bf70000&locations=189767dd6c9201c7ec227985a529067b) | 2026-12-17 |
+| **Sundt Construction Inc., Tempe, Ariz.** | Charlotte, NC, United States | Project Controls Analyst I | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12123/?utm_medium=jobshare) | 2026-12-16 |
+
+---
+
 ### 🕐 Batch at 2026-12-16 15:55:35
 
 📊 **3 new construction jobs this batch:**
