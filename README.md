@@ -1,22 +1,28 @@
-# 🏗️ Construction Entry-Level Jobs — December 15, 2026
+# 🏗️ Construction Entry-Level Jobs — December 16, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
-### 🕐 Batch at 2026-12-15 10:41:02
+### 🕐 Batch at 2026-12-16 04:59:15
 
-📊 **7 new construction jobs this batch:**
-- JE Dunn Construction Co., Kansas City, Mo.: 3 jobs
-- SOLV Energy, San Diego, Calif.: 2 jobs
-- The Weitz Co., Des Moines, Iowa†: 2 jobs
+📊 **11 new construction jobs this batch:**
+- AstraZeneca: 1 job
+- Clune Construction, Chicago, Ill.: 1 job
+- Gilbane Building Co., Providence, R.I.†: 2 jobs
+- Sundt Construction Inc., Tempe, Ariz.: 1 job
+- The Weitz Co., Des Moines, Iowa†: 6 jobs
 
 | 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
 |---|---|---|---|---|
-| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Estimating Engineer 1- New Graduate | [Apply](https://jobs.jedunn.com/job/Atlanta-Estimating-Engineer-1-New-Graduate-GA-30339/1458475100/) | Unknown |
-| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Estimating Engineer 1- New Graduate | [Apply](https://jobs.jedunn.com/job/Kansas-City-Estimating-Engineer-1-New-Graduate-MO-64106/1458485000/) | Unknown |
-| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Field Engineer 2 | [Apply](https://jobs.jedunn.com/job/El-Paso-Field-Engineer-2-TX-79901/1458647800/) | Unknown |
-| **SOLV Energy, San Diego, Calif.** | Princeville, IL | EPC Project Engineer (Princeville, IL) | [Apply](https://solvenergy.wd1.myworkdayjobs.com/en-US/SOLV_External_Career/job/Princeville-IL/EPC-Project-Engineer--Illinois-_J14263) | Posted 7 Days Ago |
-| **SOLV Energy, San Diego, Calif.** | Sullivan, IN | EPC Project Engineer (Sullivan County, IN) | [Apply](https://solvenergy.wd1.myworkdayjobs.com/en-US/SOLV_External_Career/job/Sullivan-IN/EPC-Project-Engineer--Sullivan-County--IN-_J14434) | Posted 7 Days Ago |
-| **The Weitz Co., Des Moines, Iowa†** | Des Moines, IA | Electrical Assistant Project Manager | [Apply](https://weitz.wd504.myworkdayjobs.com/en-US/WeitzCareers/job/Des-Moines-IA/Electrical-Assistant-Project-Manager_R-100321) | Posted Yesterday |
-| **The Weitz Co., Des Moines, Iowa†** | Tulsa, OK | Project Safety Engineer | [Apply](https://weitz.wd504.myworkdayjobs.com/en-US/WeitzCareers/job/Tulsa-OK/Project-Safety-Engineer_R-100694) | Posted Yesterday |
+| **AstraZeneca** | Frederick, Maryland, United States of America | Quality Control Information Systems (QCIS) Specialist | [Apply](https://careers.astrazeneca.com/job/frederick/quality-control-information-systems-qcis-specialist/7684/104638394608) | 2026-12-15 |
+| **Clune Construction, Chicago, Ill.** | Dallas, TX | Assistant Superintendent - Tenant Improvement | [Apply](https://clunegc.wd12.myworkdayjobs.com/en-US/CluneGC/job/Dallas-TX/Assistant-Superintendent---Tenant-Improvement_JR101298-1) | Posted Today |
+| **Gilbane Building Co., Providence, R.I.†** | N/A | Field Engineer II | [Apply](https://careers-gilbaneco.icims.com/jobs/16046/field-engineer-ii/job?in_iframe=1) | 2024-12-16T04:58:19.710Z |
+| **Gilbane Building Co., Providence, R.I.†** | N/A | VDC Engineer II | [Apply](https://careers-gilbaneco.icims.com/jobs/16045/vdc-engineer-ii/job?in_iframe=1) | 2024-12-16T04:58:19.788Z |
+| **Sundt Construction Inc., Tempe, Ariz.** | Tucson, AZ, United States | Project Engineer I - Electrical | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12112/?utm_medium=jobshare) | 2026-12-15 |
+| **The Weitz Co., Des Moines, Iowa†** | Texas (Project) | Estimator II | [Apply](https://weitz.wd504.myworkdayjobs.com/en-US/WeitzCareers/job/Texas-Project/Estimator-II_R-100671) | Posted 6 Days Ago |
+| **The Weitz Co., Des Moines, Iowa†** | Iowa, Des Moines (Office) | Estimator II | [Apply](https://weitz.wd504.myworkdayjobs.com/en-US/WeitzCareers/job/Iowa-Des-Moines-Office/Estimator-II_R-100646) | Posted 8 Days Ago |
+| **The Weitz Co., Des Moines, Iowa†** | Beaumont, TX | Field Engineer - Industrial Construction (Traveling) | [Apply](https://weitz.wd504.myworkdayjobs.com/en-US/WeitzCareers/job/Beaumont-TX/Field-Engineer---Industrial-Construction--Traveling-_R-100296-1) | Posted Yesterday |
+| **The Weitz Co., Des Moines, Iowa†** | Colorado, Denver (Project) | Field Engineer - Telluride, CO (Traveling) | [Apply](https://weitz.wd504.myworkdayjobs.com/en-US/WeitzCareers/job/Colorado-Denver-Project/Field-Engineer---Telluride--CO--Traveling-_R-100279) | Posted Yesterday |
+| **The Weitz Co., Des Moines, Iowa†** | Colorado, Denver (Project) | Field Engineer - Telluride, CO (Traveling) | [Apply](https://weitz.wd504.myworkdayjobs.com/en-US/WeitzCareers/job/Colorado-Denver-Project/Field-Engineer---Telluride--CO--Traveling-_R-100639) | Posted 7 Days Ago |
+| **The Weitz Co., Des Moines, Iowa†** | Iowa, Des Moines (Warehouse) | Prefabrication Shop - Project Engineer II | [Apply](https://weitz.wd504.myworkdayjobs.com/en-US/WeitzCareers/job/Iowa-Des-Moines-Warehouse/Prefabrication-Shop---Project-Engineer-II_R-100612) | Posted 13 Days Ago |
 
 ---
 
