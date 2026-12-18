@@ -1,6 +1,17 @@
 # 🏗️ Construction Entry-Level Jobs — December 18, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-18 14:50:03
+
+📊 **1 new construction jobs this batch:**
+- SOLV Energy, San Diego, Calif.: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **SOLV Energy, San Diego, Calif.** | Flagstaff, AZ | EPC Assistant Superintendent (Flagstaff, AZ) | [Apply](https://solvenergy.wd1.myworkdayjobs.com/en-US/SOLV_External_Career/job/Flagstaff-AZ/EPC-Assistant-Superintendent--Flagstaff--AZ-_J13938) | Posted 10 Days Ago |
+
+---
+
 ### 🕐 Batch at 2026-12-18 07:55:32
 
 📊 **3 new construction jobs this batch:**
