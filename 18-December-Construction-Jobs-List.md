@@ -1,6 +1,31 @@
 # 🏗️ Construction Entry-Level Jobs — December 18, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-18 19:37:33
+
+📊 **11 new construction jobs this batch:**
+- HITT Contracting, Falls Church, Va.: 1 job
+- JE Dunn Construction Co., Kansas City, Mo.: 1 job
+- SOLV Energy, San Diego, Calif.: 5 jobs
+- The Christman Co., Lansing, Mich.: 3 jobs
+- The Weitz Co., Des Moines, Iowa†: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **HITT Contracting, Falls Church, Va.** | Lubbock, TX | Commercial Construction Assistant Project Manager - Mission Critical | [Apply](https://hitt.wd503.myworkdayjobs.com/en-US/HITT/job/Lubbock-TX/Commercial-Construction-Assistant-Project-Manager---Mission-Critical_JR103133) | Posted Today |
+| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Project Engineer 2, Self Perform | [Apply](https://jobs.jedunn.com/job/Atlanta-Project-Engineer-2%2C-Self-Perform-GA-30339/1460008100/) | Unknown |
+| **SOLV Energy, San Diego, Calif.** | Cleburn, TX | EPC Assistant Project Manager, Utility Scale Solar (Cleburne, TX) | [Apply](https://solvenergy.wd1.myworkdayjobs.com/en-US/SOLV_External_Career/job/Cleburn-TX/EPC-Assistant-Project-Manager--Utility-Scale-Solar--Cleburne--TX-_J14443) | Posted 10 Days Ago |
+| **SOLV Energy, San Diego, Calif.** | Cleburn, TX | EPC Project Engineer (Cleburne, TX) | [Apply](https://solvenergy.wd1.myworkdayjobs.com/en-US/SOLV_External_Career/job/Cleburn-TX/EPC-Project-Engineer--Cleburne--TX-_J14478) | Posted 4 Days Ago |
+| **SOLV Energy, San Diego, Calif.** | Pekin, IL | EPC Project Engineer (Peoria, IL) | [Apply](https://solvenergy.wd1.myworkdayjobs.com/en-US/SOLV_External_Career/job/Pekin-IL/EPC-Project-Engineer--Illinois-_J14264) | Posted 10 Days Ago |
+| **SOLV Energy, San Diego, Calif.** | Sullivan, IN | EPC Project Engineer (Sullivan County, IN) | [Apply](https://solvenergy.wd1.myworkdayjobs.com/en-US/SOLV_External_Career/job/Sullivan-IN/EPC-Project-Engineer--Sullivan-County--IN-_J14433) | Posted 10 Days Ago |
+| **SOLV Energy, San Diego, Calif.** | Sacramento, CA | Project Engineer, SDI Services | [Apply](https://solvenergy.wd1.myworkdayjobs.com/en-US/SOLV_External_Career/job/Sacramento-CA/Project-Engineer--SDI-Services_J14497) | Posted Today |
+| **The Christman Co., Lansing, Mich.** | Grand Rapids, MI | Estimator | [Apply](https://christmanco.wd108.myworkdayjobs.com/en-US/careers/job/Grand-Rapids-MI/Estimator_R-100834) | Posted Today |
+| **The Christman Co., Lansing, Mich.** | Indianapolis, IN | MEP Coordinator | [Apply](https://christmanco.wd108.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN/MEP-Coordinator_R-100832) | Posted Today |
+| **The Christman Co., Lansing, Mich.** | Sterling, VA | Project Engineer | [Apply](https://christmanco.wd108.myworkdayjobs.com/en-US/careers/job/Sterling-VA/Project-Engineer_R-100837) | Posted Today |
+| **The Weitz Co., Des Moines, Iowa†** | Nebraska, LaVista (Office) | Project Coordinator | [Apply](https://weitz.wd504.myworkdayjobs.com/en-US/WeitzCareers/job/Nebraska-LaVista-Office/Project-Coordinator_R-100713) | Posted Today |
+
+---
+
 ### 🕐 Batch at 2026-12-18 14:50:03
 
 📊 **1 new construction jobs this batch:**
