@@ -1,6 +1,19 @@
 # 🏗️ Construction Entry-Level Jobs — December 18, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-18 23:29:09
+
+📊 **2 new construction jobs this batch:**
+- JE Dunn Construction Co., Kansas City, Mo.: 1 job
+- Sundt Construction Inc., Tempe, Ariz.: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Project Engineer 2 | [Apply](https://jobs.jedunn.com/job/Mesa-Project-Engineer-2-AZ-85201/1460083200/) | Unknown |
+| **Sundt Construction Inc., Tempe, Ariz.** | Richmond, VA, United States | Field Coordinator | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12159/?utm_medium=jobshare) | 2026-12-18 |
+
+---
+
 ### 🕐 Batch at 2026-12-18 19:37:33
 
 📊 **11 new construction jobs this batch:**
