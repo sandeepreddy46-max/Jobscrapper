@@ -1,14 +1,14 @@
-# 🏗️ Construction Entry-Level Jobs — December 20, 2026
+# 🏗️ Construction Entry-Level Jobs — December 21, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
-### 🕐 Batch at 2026-12-20 19:11:11
+### 🕐 Batch at 2026-12-21 12:46:01
 
 📊 **1 new construction jobs this batch:**
-- SOLV Energy, San Diego, Calif.: 1 job
+- JE Dunn Construction Co., Kansas City, Mo.: 1 job
 
 | 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
 |---|---|---|---|---|
-| **SOLV Energy, San Diego, Calif.** | Childress, TX | EPC Project Engineer (Childress, TX) (Temp-to-Hire) | [Apply](https://solvenergy.wd1.myworkdayjobs.com/en-US/SOLV_External_Career/job/Childress-TX/EPC-Project-Engineer--Childress--TX---Temp-to-Hire-_J14488) | Posted 10 Days Ago |
+| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Project Engineer - Drywall Self Perform | [Apply](https://jobs.jedunn.com/job/Nashville-Project-Engineer-Drywall-Self-Perform-TN-37210/1371129800/) | Unknown |
 
 ---
 
