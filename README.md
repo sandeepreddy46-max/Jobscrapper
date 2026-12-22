@@ -1,6 +1,19 @@
 # 🏗️ Construction Entry-Level Jobs — December 22, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-22 23:45:54
+
+📊 **2 new construction jobs this batch:**
+- Clune Construction, Chicago, Ill.: 1 job
+- HITT Contracting, Falls Church, Va.: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **Clune Construction, Chicago, Ill.** | Phoenix, AZ | Project Scheduler | [Apply](https://clunegc.wd12.myworkdayjobs.com/en-US/CluneGC/job/Phoenix-AZ/Project-Scheduler_JR101654) | Posted Today |
+| **HITT Contracting, Falls Church, Va.** | Falls Church, VA | Commercial Construction Assistant Project Manager | [Apply](https://hitt.wd503.myworkdayjobs.com/en-US/HITT/job/Falls-Church-VA/Commercial-Construction-Assistant-Project-Manager_JR103142) | Posted Today |
+
+---
+
 ### 🕐 Batch at 2026-12-22 18:56:49
 
 📊 **5 new construction jobs this batch:**
