@@ -1,6 +1,23 @@
 # 🏗️ Construction Entry-Level Jobs — December 22, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-22 18:56:49
+
+📊 **5 new construction jobs this batch:**
+- Clayco, Chicago, Ill.: 3 jobs
+- JE Dunn Construction Co., Kansas City, Mo.: 1 job
+- The Christman Co., Lansing, Mich.: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **Clayco, Chicago, Ill.** | Canton, OH, United States | VDC Engineer | [Apply](https://jobs.crelate.com/portal/clayco/job/zcfuqb3ut84jyndt37pg7ixwxh) | 2026-12-22T17:38:34Z |
+| **Clayco, Chicago, Ill.** | Chicago, IL, United States | VDC Engineer | [Apply](https://jobs.crelate.com/portal/clayco/job/mhqoz7yh11sqkr4hwi8zimoebh) | 2026-12-22T17:19:21.88Z |
+| **Clayco, Chicago, Ill.** | Philadelphia, PA, United States | VDC Engineer | [Apply](https://jobs.crelate.com/portal/clayco/job/uzbye3jz1axu7af3sjk156y36y) | 2026-12-22T17:16:24.06Z |
+| **JE Dunn Construction Co., Kansas City, Mo.** | N/A | Project Engineer 2- Tallashassee | [Apply](https://jobs.jedunn.com/job/Tampa-Project-Engineer-2-Tallashassee-FL-33609/1460757300/) | Unknown |
+| **The Christman Co., Lansing, Mich.** | Sterling, VA | Estimator | [Apply](https://christmanco.wd108.myworkdayjobs.com/en-US/careers/job/Sterling-VA/Estimator_R-100840) | Posted Today |
+
+---
+
 ### 🕐 Batch at 2026-12-22 03:09:02
 
 📊 **3 new construction jobs this batch:**
