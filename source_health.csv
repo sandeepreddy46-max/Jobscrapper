@@ -1,12 +1,12 @@
 company,status,current_matches,new_matches,detail
 ABB,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 "AECOM, Dallas, Texas",BROWSER_ONLY,0,0,verified source requires browser/session or blocks GitHub Actions HTTP
-AMD,FAILED,0,0,"HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f104047a5d0>, 'Connection to ca"
+AMD,FAILED,0,0,"HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /careers-home/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f71643bf950>, 'Connection to ca"
 "ARCO Construction Cos., St. Louis, Mo.",FAILED,0,0,404 Client Error: Not Found for url: https://careers.thearcoway.com/api/jobs?sortBy=relevance&page=1&internal=false
 ASM International,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 ASML,FAILED,0,0,401 Client Error: Unauthorized for url: https://discover-euc1.sitecorecloud.io/discover/v2/126200477
 AbbVie,FAILED,0,0,Workday 429 at https://abbvie.wd5.myworkdayjobs.com/wday/cxs/abbvie/abbvie_careers/jobs
-Adobe,FAILED,0,0,Workday 429 at https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs
+Adobe,WORKING,0,0,
 "Adolfson & Peterson Construction, Minneapolis, Minn.†",WORKING,6,0,
 Airbnb,WORKING,0,0,
 "Alberici-Flintco, St. Louis, Mo.†",FAILED,0,0,no supported ATS or structured JobPosting data discovered
@@ -48,11 +48,11 @@ CBRE,FAILED,0,0,Avature search page returned no job records
 "Choate Construction Co., Atlanta, Ga.",FAILED,0,0,Workday 429 at https://choateco.wd503.myworkdayjobs.com/wday/cxs/choateco/Choate/jobs
 Cisco,FAILED,0,0,Workday 429 at https://cisco.wd1.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs
 Citi,FAILED,0,0,Workday 429 at https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs
-"Clark Group, McLean, Va.",WORKING,10,1,
+"Clark Group, McLean, Va.",FAILED,0,0,Workday 429 at https://clark.wd503.myworkdayjobs.com/wday/cxs/clark/ClarkExternal/jobs
 "Clayco, Chicago, Ill.",WORKING,30,0,
 "Clune Construction, Chicago, Ill.",WORKING,5,0,
 "Coastal Construction Group, Miami, Fla.†",FAILED,0,0,no supported ATS or structured JobPosting data discovered
-Coca-Cola,FAILED,0,0,no supported ATS or structured JobPosting data discovered
+Coca-Cola,FAILED,0,0,public careers page blocked (429); direct source adapter needed
 Compass Datacenters,FAILED,0,0,public careers page blocked (403); direct source adapter needed
 "Consigli Building Group Inc., Milford, Mass.†",FAILED,0,0,no supported ATS or structured JobPosting data discovered
 "Construction Partners Inc., Dothan, Ala.†",FAILED,0,0,no supported ATS or structured JobPosting data discovered
@@ -79,9 +79,9 @@ Equinix,FAILED,0,0,Workday 429 at https://equinix.wd1.myworkdayjobs.com/wday/cxs
 "Evans General Contractors, Alpharetta, Ga.",FAILED,0,0,no supported ATS or structured JobPosting data discovered
 Exyte,WORKING,0,0,
 "F.A. Wilhelm Construction Co. Inc., Indianapolis, Ind.†",FAILED,0,0,no supported ATS or structured JobPosting data discovered
-FedEx,WORKING,1,1,
+FedEx,WORKING,0,0,
 "Ferreira Construction Co. Inc., Branchburg, N.J.†",FAILED,0,0,no supported ATS or structured JobPosting data discovered
-"Ferrovial Construction, Austin, Texas",FAILED,0,0,"HTTPSConnectionPool(host='careers.ferrovial.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.ferrovial.com', port=443) at 0x7f1032156150>, 'Connection to car"
+"Ferrovial Construction, Austin, Texas",FAILED,0,0,"HTTPSConnectionPool(host='careers.ferrovial.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.ferrovial.com', port=443) at 0x7f715c6bff90>, 'Connection to car"
 Firefly Aerospace,WORKING,0,0,
 First Solar,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 "FlatironDragados, Atlanta, Ga.†",FAILED,0,0,"HTTPSConnectionPool(host='careers.flatironcorp.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='careers.flatironcorp.com', port=443): Failed to resolve 'careers.flat"
@@ -101,7 +101,7 @@ Google,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 "Gray, Lexington, Ky.†",FAILED,0,0,no supported ATS or structured JobPosting data discovered
 "HITT Contracting, Falls Church, Va.",FAILED,0,0,Workday 429 at https://hitt.wd503.myworkdayjobs.com/wday/cxs/hitt/HITT/jobs
 "Harvey Cleary, Houston, Texas",FAILED,0,0,no supported ATS or structured JobPosting data discovered
-"Haskell, Jacksonville, Fla.†",FAILED,0,0,"HTTPSConnectionPool(host='careers.haskell.com', port=443): Max retries exceeded with url: /careers-home (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.haskell.com', port=443) at 0x7f1032503210>, 'Connectio"
+"Haskell, Jacksonville, Fla.†",FAILED,0,0,"HTTPSConnectionPool(host='careers.haskell.com', port=443): Max retries exceeded with url: /careers-home (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.haskell.com', port=443) at 0x7f71649e9310>, 'Connectio"
 "Hensel Phelps, Greeley, Colo.",WORKING,0,0,
 Hewlett Packard Enterprise,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 "Hoar Construction, Birmingham, Ala.",FAILED,0,0,no supported ATS or structured JobPosting data discovered
@@ -110,7 +110,7 @@ Hewlett Packard Enterprise,FAILED,0,0,no supported ATS or structured JobPosting 
 Honeywell,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 Hyundai Motor Group,FAILED,0,0,"HTTPSConnectionPool(host='careers.hyundai.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPSConnection(host='careers.hyundai.com', port=443): Failed to resolve 'careers.hyundai.com' ("
 IBM,FAILED,0,0,Workday 422 at https://ibm.wd12.myworkdayjobs.com/wday/cxs/ibm/External/jobs
-Intel,WORKING,0,0,
+Intel,FAILED,0,0,Workday 429 at https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs
 Iron Mountain Data Centers,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 "J.T. Magen & Co. Inc., New York, N.Y.",FAILED,0,0,no supported ATS or structured JobPosting data discovered
 "JE Dunn Construction Co., Kansas City, Mo.",WORKING,1,0,
@@ -134,11 +134,11 @@ Lucid Motors,FAILED,0,0,no supported ATS or structured JobPosting data discovere
 Marvell Technology,FAILED,0,0,Workday 429 at https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs
 "MasTec Inc., Coral Gables, Fla.†",FAILED,0,0,"HTTPSConnectionPool(host='careers.mastec.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mas"
 "McCarthy Holdings Inc., St. Louis, Mo.",WORKING,0,0,
-"McDermott International, Houston, Texas",FAILED,0,0,"HTTPSConnectionPool(host='careers.mcdermott.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mcdermott.com', port=443) at 0x7f103222b890>, 'Connection to car"
+"McDermott International, Houston, Texas",FAILED,0,0,"HTTPSConnectionPool(host='careers.mcdermott.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.mcdermott.com', port=443) at 0x7f715c83c190>, 'Connection to car"
 McDonald’s,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 "McGough, Roseville, Minn.",FAILED,0,0,Workday 429 at https://mcgough.wd504.myworkdayjobs.com/wday/cxs/mcgough/McGoughGlobalCareers/jobs
 Mercedes-Benz,FAILED,0,0,no supported ATS or structured JobPosting data discovered
-Merck,FAILED,0,0,Workday 422 at https://merck.wd5.myworkdayjobs.com/wday/cxs/merck/Search/jobs
+Merck,FAILED,0,0,Workday 429 at https://merck.wd5.myworkdayjobs.com/wday/cxs/merck/Search/jobs
 "Messer Construction Co., Cincinnati, Ohio†",FAILED,0,0,404 Client Error: Not Found for url: https://www.messer.com/careers/
 Meta,FAILED,0,0,400 Client Error: Bad Request for url: https://www.metacareers.com/jobs/
 "Michels, Brownsville, Wis.",FAILED,0,0,404 Client Error: Not Found for url: https://www.michels.us/careers/
@@ -152,7 +152,7 @@ Morgan Stanley,FAILED,0,0,Workday 429 at https://ms.wd5.myworkdayjobs.com/wday/c
 NTT Global Data Centers,WORKING,0,0,
 NVIDIA,FAILED,0,0,Workday 429 at https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
 "Nabholz, Conway, Ark.",FAILED,0,0,no supported ATS or structured JobPosting data discovered
-Netflix,FAILED,0,0,Workday 422 at https://netflix.wd5.myworkdayjobs.com/wday/cxs/netflix/Netflix_External_Site/jobs
+Netflix,FAILED,0,0,Workday 429 at https://netflix.wd5.myworkdayjobs.com/wday/cxs/netflix/Netflix_External_Site/jobs
 NextEra Energy,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 Nike,FAILED,0,0,Workday 429 at https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/Search/jobs
 Northrop Grumman,FAILED,0,0,Workday 429 at https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs
@@ -163,9 +163,9 @@ Oracle,FAILED,0,0,Workday 429 at https://oracle.wd5.myworkdayjobs.com/wday/cxs/o
 "PCL Construction Enterprises Inc., Denver, Colo.†",WORKING,5,0,
 "PJ Dick - Trumbull - Lindy Group, Pittsburgh, Pa.",FAILED,0,0,no supported ATS or structured JobPosting data discovered
 Palantir,WORKING,0,0,
-Panasonic Energy,FAILED,0,0,"HTTPSConnectionPool(host='careers.na.panasonic.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.na.panasonic.com', port=443) at 0x7f10446ec250>, 'Connection "
+Panasonic Energy,FAILED,0,0,"HTTPSConnectionPool(host='careers.na.panasonic.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.na.panasonic.com', port=443) at 0x7f7164134410>, 'Connection "
 "Pepper Construction, Chicago, Ill.",FAILED,0,0,no supported ATS or structured JobPosting data discovered
-PepsiCo,FAILED,0,0,"HTTPSConnectionPool(host='www.pepsicojobs.com', port=443): Max retries exceeded with url: /main/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pepsicojobs.com', port=443) at 0x7f10322dc950>, 'Connection t"
+PepsiCo,FAILED,0,0,"HTTPSConnectionPool(host='www.pepsicojobs.com', port=443): Max retries exceeded with url: /main/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pepsicojobs.com', port=443) at 0x7f715c3a6590>, 'Connection t"
 "Performance Contractors Inc., Baton Rouge, La.†",FAILED,0,0,no supported ATS or structured JobPosting data discovered
 Pfizer,FAILED,0,0,Workday 429 at https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs
 "Phillips Infrastructure Corp., Knoxville, Tenn.†",FAILED,0,0,no supported ATS or structured JobPosting data discovered
@@ -194,7 +194,7 @@ Sanofi,WORKING,0,0,
 Scale AI,WORKING,1,0,
 Schneider Electric,FAILED,0,0,public careers page blocked (403); direct source adapter needed
 Seagate Technology,FAILED,0,0,no supported ATS or structured JobPosting data discovered
-ServiceNow,FAILED,0,0,Workday 422 at https://servicenow.wd5.myworkdayjobs.com/wday/cxs/servicenow/External/jobs
+ServiceNow,FAILED,0,0,Workday 429 at https://servicenow.wd5.myworkdayjobs.com/wday/cxs/servicenow/External/jobs
 "Shawmut Design and Construction, Boston, Mass.",FAILED,0,0,no supported ATS or structured JobPosting data discovered
 Siemens,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 Sierra Space,FAILED,0,0,Workday 429 at https://sierraspace.wd1.myworkdayjobs.com/wday/cxs/sierraspace/Sierra_Space_External_Career_Site/jobs
@@ -224,7 +224,7 @@ Tokyo Electron,FAILED,0,0,Workday 429 at https://tel.wd3.myworkdayjobs.com/wday/
 Toyota,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 "Turner Construction Co., New York City, N.Y.†",FAILED,0,0,401 Client Error: Unauthorized for url: https://us.api.csod.com/rec-job-search/external/jobs
 "Turner Industries Group LLC, Baton Rouge, La.†",FAILED,0,0,no supported ATS or structured JobPosting data discovered
-"Tutor Perini Corp., Sylmar, Calif.†",FAILED,0,0,"HTTPSConnectionPool(host='careers.tutorperini.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.tutorperini.com', port=443) at 0x7f10327abb10>, 'Connection to"
+"Tutor Perini Corp., Sylmar, Calif.†",FAILED,0,0,"HTTPSConnectionPool(host='careers.tutorperini.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.tutorperini.com', port=443) at 0x7f715c4c6d90>, 'Connection to"
 UPS,FAILED,0,0,no supported ATS or structured JobPosting data discovered
 Uber,FAILED,0,0,public careers page blocked (406); direct source adapter needed
 Unilever,FAILED,0,0,Workday 429 at https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Professionals/jobs
