@@ -1,16 +1,18 @@
-# 🏗️ Construction Entry-Level Jobs — December 28, 2026
+# 🏗️ Construction Entry-Level Jobs — December 29, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
-### 🕐 Batch at 2026-12-28 18:45:10
+### 🕐 Batch at 2026-12-29 02:16:50
 
 📊 **3 new construction jobs this batch:**
-- Brinkmann Constructors, Chesterfield, Mo.: 3 jobs
+- Clune Construction, Chicago, Ill.: 1 job
+- HITT Contracting, Falls Church, Va.: 1 job
+- SpaceX: 1 job
 
 | 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
 |---|---|---|---|---|
-| **Brinkmann Constructors, Chesterfield, Mo.** | Kansas City | Assistant Project Manager | [Apply](https://brinkmannconstructors.wd503.myworkdayjobs.com/en-US/Brinkmann_Careers/job/Kansas-City/Assistant-Project-Manager_2026-1951-1) | Posted 6 Days Ago |
-| **Brinkmann Constructors, Chesterfield, Mo.** | Kansas City | Assistant Superintendent- Entry Level | [Apply](https://brinkmannconstructors.wd503.myworkdayjobs.com/en-US/Brinkmann_Careers/job/Kansas-City/Assistant-Superintendent--Entry-Level_2026-2094) | Posted 6 Days Ago |
-| **Brinkmann Constructors, Chesterfield, Mo.** | Kansas City | Experienced Project Engineer | [Apply](https://brinkmannconstructors.wd503.myworkdayjobs.com/en-US/Brinkmann_Careers/job/Kansas-City/Experienced-Project-Engineer_2026-1948) | Posted 6 Days Ago |
+| **Clune Construction, Chicago, Ill.** | Phoenix, AZ | Project Coordinator | [Apply](https://clunegc.wd12.myworkdayjobs.com/en-US/CluneGC/job/Phoenix-AZ/Project-Coordinator_JR101656) | Posted Today |
+| **HITT Contracting, Falls Church, Va.** | Falls Church, VA | Commercial Construction Assistant Project Manager | [Apply](https://hitt.wd503.myworkdayjobs.com/en-US/HITT/job/Falls-Church-VA/Commercial-Construction-Assistant-Project-Manager_JR103149) | Posted Today |
+| **SpaceX** | Woodinville, WA | Production Scheduler (Starlink Aviation) | [Apply](https://boards.greenhouse.io/spacex/jobs/8999352002?gh_jid=8999352002) | 2026-12-28T16:12:04-05:00 |
 
 ---
 
