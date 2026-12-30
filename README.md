@@ -1,6 +1,17 @@
 # 🏗️ Construction Entry-Level Jobs — December 30, 2026
 > Updated every hour. Newest detected batch first. US construction/civil roles; explicit required minimum experience above 2 years is rejected.
 
+### 🕐 Batch at 2026-12-30 21:55:43
+
+📊 **1 new construction jobs this batch:**
+- Sundt Construction Inc., Tempe, Ariz.: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Link | 📅 Posted |
+|---|---|---|---|---|
+| **Sundt Construction Inc., Tempe, Ariz.** | Ogden, UT, United States | Project Engineer - Advanced Facilities | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12211/?utm_medium=jobshare) | 2026-12-30 |
+
+---
+
 ### 🕐 Batch at 2026-12-30 16:08:33
 
 📊 **1 new construction jobs this batch:**
